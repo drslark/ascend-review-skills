@@ -15,3 +15,4 @@ Install the shared principles alongside either specialized reviewer under the sa
 | Skill | Review focus |
 | --- | --- |
 | [review-replay-ssm](review-replay-ssm/SKILL.md) | Review ReplaySSM operator boundaries, algorithm selection, dispatch stalls, test scope, branching, and terminology. |
+| [review-speculator-adaptation](review-speculator-adaptation/SKILL.md) | Review vLLM-Ascend speculators for upstream reuse, KV ownership, distributed draft execution, graph capture, and test scope. |
