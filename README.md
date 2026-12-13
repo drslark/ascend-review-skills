@@ -14,3 +14,4 @@ Install the shared principles alongside either specialized reviewer under the sa
 
 | Skill | Review focus |
 | --- | --- |
+| [review-replay-ssm](review-replay-ssm/SKILL.md) | Review ReplaySSM operator boundaries, algorithm selection, dispatch stalls, test scope, branching, and terminology. |
