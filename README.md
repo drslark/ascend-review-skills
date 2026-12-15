@@ -1,10 +1,16 @@
 # Ascend review skills
 
-Reusable code review skills for vLLM and vLLM-Ascend. Each directory contains a standalone skill. Copy or link the complete directory into your agent's skill directory, keeping its name intact.
+Reusable skills for reviewing vLLM and vLLM-Ascend code and implementing focused changes. Copy or link each complete skill directory into your agent's skill root and keep its name intact.
 
 See [AGENTS.md](AGENTS.md) for contribution and commit conventions.
 
-## Skills
+## Shared review principles
+
+Use [review-code-change-principles](review-code-change-principles/SKILL.md) for general reviews and focused code changes. Its first section, [Make Minimal Code Changes](review-code-change-principles/SKILL.md#make-minimal-code-changes), covers the production caller, the smallest correct change, and validation.
+
+Install the shared principles alongside either specialized reviewer under the same skill root.
+
+## Specialized review skills
 
 | Skill | Review focus |
 | --- | --- |
